@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form Manipulation</title>
+        <script src="index1.js"></script>
+        <link rel="stylesheet" href="index1.css">
+    </head>
+    <body>
+        <div class="input-box">
+            <div class="input-group">
+                <label for="name">Name: </label>
+                <input type="text" id="name" placeholder="Enter Name">
+            </div>
+            <div class="input-group">
+                <label for="email">Email Id:</label>
+                <input type="email" id="email" placeholder="Enter email">
+            </div>
+            <div class="input-group">
+                <label for="contact">Contact No: </label>
+                <input type="tel" id="contact" placeholder="Enter Contact No" pattern="[5-9]{1}[0-9]{9}">
+            </div>
+            <div class="input-group">
+                <label for="account">Account Type</label>
+                <select id="account">
+                    <option value="Savings">Savings</option>
+                    <option value="Current">Current</option>
+                </select>      
+            </div>
+
+            <button onclick="addContact()" id="button">Add Customer</button>
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Contact</th>
+                    <th>Account Type</th>
+                </tr>
+            </thead>
+            <tbody id="contacttablebody">
+
+            </tbody>
+        </table>
+    </body>
+</html>

@@ -1,0 +1,51 @@
+body {
+      font-family: Arial;
+      background-color: #f0f0f0;
+      text-align: center;
+      margin-top: 50px;
+    }
+.input-group {
+      margin: 10px auto;
+      border:1px solid black;
+      padding: 10px 20px 10px 20px;
+      margin-bottom: 20px;     
+      margin-left: 10px;
+      margin-right: 5px;
+    }
+table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      width: 60%;
+    }
+th, td {
+      border: 1px solid #444;
+      padding: 10px;
+    }
+th {
+      background-color: #333;
+      color: white;
+    }
+.input-box{
+      border:1px solid black;
+      display:block;
+      justify-content: center;
+      align-items: center;
+      padding:30px;
+      margin: 10px auto;
+      width:fit-content
+}
+#button{
+    background-color: #444;
+    color: white;
+    padding:5px;
+    border-radius: 7px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 15px;
+}
+button:hover{
+    cursor:pointer;
+    opacity: 0.5;
+}
+#name,#email,#contact,#account{
+    height:2em;
+}
