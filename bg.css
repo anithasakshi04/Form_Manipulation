@@ -1,0 +1,16 @@
+body{
+    background-color: azure;
+    background:linear-gradient(-45deg,#ee7752,#e73c7e,#23a6d5,rgb(18,185,140),rgb(179, 77, 77),black);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+}
+@keyframes gradientBG {
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
